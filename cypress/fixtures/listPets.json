@@ -1,0 +1,34 @@
+[
+  {
+    "id": 173218101,
+    "category": {
+      "id": 1,
+      "name": "dog"
+    },
+    "name": "Snoopy",
+    "photoUrls": [],
+    "tags": [
+      {
+        "id": 1,
+        "name": "vaccinated"
+      }
+    ],
+    "status": "available"
+  },
+  {
+    "id": 173218102,
+    "category": {
+      "id": 2,
+      "name": "cat"
+    },
+    "name": "Garfield",
+    "photoUrls": [],
+    "tags": [
+      {
+        "id": 2,
+        "name": "lazy"
+      }
+    ],
+    "status": "available"
+  }
+]
